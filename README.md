@@ -73,12 +73,6 @@ cp .env.example .env
 
 Edit `.env` if you need to override the default backend URLs (never commit `.env` or credentials).
 
-### Environment Variables
-
-| Variable | Description | Default |
-|---|---|---|
-| `VITE_API_BASE_URL` | Base origin for REST API requests | `https://hiring-dev.internal.kloudspot.com` |
-| `VITE_SOCKET_URL` | Base origin for Socket.IO connection | `https://hiring-dev.internal.kloudspot.com` |
 
 ---
 
